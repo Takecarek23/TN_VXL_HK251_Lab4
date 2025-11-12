@@ -1,0 +1,4 @@
+watchdog.c:14:6:Watchdog_Refresh	8	static
+watchdog.c:18:15:Is_Watchdog_Reset	4	static
+watchdog.c:25:6:Watchdog_Counting	4	static
+watchdog.c:29:6:Reset_Watchdog_Counting	4	static
